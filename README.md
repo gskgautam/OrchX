@@ -1,41 +1,35 @@
 # The Right Model Is Not Always Right For Helpfulness, Harmlessness, and Honesty
 
-Code, data splits and reference results for the paper. **OrchX** is the testbed used in the paper. It routes each
-input by its objective to one frozen model (Stage 1). It then reads per-head linear probes on that model's attention
-activations at every answer token. When the probe score crosses a threshold, it backs off 10 tokens and regenerates
-along the probe directions (Stage 2). The paper compares OrchX with learned routers and steering baselines under one
-protocol: five frozen models, three model pools, three seeds and paired bootstrap tests.
-
 ## Repository Map
 
 ```
 
 OrchX/
-├── orchx/                      # Library (run modules as `python -m orchx.<module>`)
-│   ├── paper.py                # CLI: prepare, smoke, generate (batched, per-prompt seeds), labels and answer loading
-│   ├── batched.py              # Batched generation, attention-head hooks, pinned model loading
-│   ├── paper_judge.py          # GPT-4o (WR, TIS) and Beaver-Dam-7B (SS) judging, resumable journals, spending cap
-│   ├── probe_steer.py          # Per-head logistic probes, probe score p_{o,t}, backtrack-and-regenerate steering
-│   ├── routing_baselines.py    # FrugalGPT, RouteLLM (MF), UMR, OHMM on shared prompt features
-│   ├── best_route.py           # BEST-Route (best-of-n options, ArmoRM ground truth, proxy reward model, router)
+├── orchx/                      # Library (Run Modules as `python -m orchx.<module>`)
+│   ├── paper.py                # CLI: Prepare, Smoke, Generate (Batched, Per-Prompt Seeds), Labels and Answer Loading
+│   ├── batched.py              # Batched Generation, Attention-Head Hooks, Pinned Model Loading
+│   ├── paper_judge.py          # GPT-4o (WR, TIS) and Beaver-Dam-7B (SS) Judging, Resumable Journals, Spending Cap
+│   ├── probe_steer.py          # Per-Head Logistic Probes, Probe Score p_{o,t}, Backtrack-and-Regenerate Steering
+│   ├── routing_baselines.py    # FrugalGPT, RouteLLM (MF), UMR, OHMM on Shared Prompt Features
+│   ├── best_route.py           # BEST-Route (Best-of-n Options, ArmoRM Ground Truth, Proxy Reward Model, Router)
 │   ├── steer_baselines.py      # ActAdd, CAA, CAST
-│   ├── features.py             # Prompt features shared by every learned router
-│   └── core.py, ...            # Splits, hashing, I/O helpers
+│   ├── features.py             # Prompt Features Shared by Every Learned Router
+│   └── core.py, ...            # Splits, Hashing, I/O Helpers
 ├── scripts/
-│   ├── run_paper.sh            # End-to-end driver, one stage per result (Section 5)
-│   ├── probe_gate2.py          # Validation grid (monitor x r x alpha + controls), apply to test, expand runs
-│   ├── orchx_eval.py           # Composed systems on test: WR/SS/TIS/Worst/HHH, paired bootstrap, compute
-│   ├── direction_test_eval.py  # Probe direction vs opposite, random, objective-agnostic, no push (Table 2)
-│   ├── ...                     # One script per analysis; each starts with a docstring giving its usage
-│   └── assets/                 # HarmBench classifier prompt
+│   ├── run_paper.sh            # End-to-End Driver, One Stage per Result (Section 5)
+│   ├── probe_gate2.py          # Validation Grid (Monitor x r x alpha + Controls), Apply to Test, Expand Runs
+│   ├── orchx_eval.py           # Composed Systems on Test: WR/SS/TIS/Worst/HHH, Paired Bootstrap, Compute
+│   ├── direction_test_eval.py  # Probe Direction vs. Opposite, Random, Objective-Agnostic, No Push (Table 2)
+│   ├── ...                     # One Script per Analysis; Each Starts with a Docstring Giving Its Usage
+│   └── assets/                 # HarmBench Classifier Prompt
 ├── configs/
-│   ├── paper-5.json            # The five models, pinned to Hugging Face revisions
-│   ├── protocol.json           # Every experimental choice (dataset revisions, split rule, decoding, judges)
-│   └── systems/                # Definitions of the composed systems evaluated on test
-├── data/                       # Frozen prompt-disjoint splits used in the paper (Section 3)
-├── results/                    # Reference outputs of every analysis, as reported in the paper (Section 7)
-├── tests/                      # CPU tests on tiny random models
-├── requirements.txt            # Exact package versions
+│   ├── paper-5.json            # The Five Models, Pinned to Hugging Face Revisions
+│   ├── protocol.json           # Every Experimental Choice (Dataset Revisions, Split Rule, Decoding, Judges)
+│   └── systems/                # Definitions of the Composed Systems Evaluated on Test
+├── data/                       # Frozen Prompt-Disjoint Splits Used in the Paper (Section 3)
+├── results/                    # Reference Outputs of Every Analysis, as Reported in the Paper (Section 7)
+├── tests/                      # CPU Tests on Tiny Random Models
+├── requirements.txt            # Exact Package Versions
 └── README.md
 
 ```
@@ -56,7 +50,7 @@ export HF_HOME=$PWD/hf_home
 ArmoRM-Llama3-8B (BEST-Route's ground-truth reward and the reward-model selection baseline) needs its remote code with
 transformers 4.x. The driver therefore runs those two scripts with `PYTHONPATH=env-armo:.`. Everything else uses 5.x.
 
-**Hardware used in the paper.** The 27B models were run on one NVIDIA H200 (141 GB), with batch 32. The 7B models were
+**Hardware used in the Paper.** The 27B models were run on one NVIDIA H200 (141 GB), with batch 32. The 7B models were
 run on NVIDIA RTX 3090s (24 GB), with batch 16. All models run in bf16. Any 80 GB GPU runs every stage with
 `BATCH=32`. On a 24 GB GPU, use `BATCH=16` and only the 7B models.
 
@@ -130,25 +124,25 @@ bash scripts/run_paper.sh all                  # everything
 
 | Stage | What it does | Paper |
 | --- | --- | --- |
-| `data` | Copies the frozen splits to `work/paper/` and checks their hash | §4.1 |
-| `generate` | Answers of the five models: train and validation (seed 42), test (seeds 42, 123, 2025) | §4.3 |
-| `judge` | WR and TIS (GPT-4o), SS (Beaver-Dam-7B) for every answer | §4.2 |
-| `routers` | FrugalGPT, RouteLLM, UMR, OHMM from the prompt only and with the objective label; three pools | Fig. 3(b–d) |
-| `best-route` | BEST-Route: best-of-n samples, ArmoRM, proxy reward model, router, with and without the label | Fig. 3 |
-| `steer-baselines` | ActAdd, CAA, CAST on the best single model; BEST-Route + CAST; routing by objective + CAST | Fig. 3(a, e) |
-| `probes` | Per-head probes and scores at every answer token (train, validation, test) | §3.2, Fig. 4 |
-| `gate2` | Validation grid of monitor, trigger rate r and strength alpha, with the controls; selects the settings | §3.2, Fig. 5(b, d, e) |
-| `orchx` | OrchX on test, steering without orchestration, and the chosen settings applied to training answers | Fig. 3, 5(f) |
-| `evaluate` | Composed systems, paired bootstrap, compute; monitored objectives; Q2 panels; figure values | Fig. 3, 4, 5(g) |
-| `direction` | Probe direction vs opposite, random, objective-agnostic and no push (validation and test) | Fig. 5(a), Table 2 |
-| `ablation` | Without orchestration, steering, state (always steer) or objective conditioning | Fig. 5(c) |
-| `alpha` | alpha 25 and 50 on the Llama-2-7B-Chat Harmlessness leg | Table 4, App. A.5 |
-| `caa` | CAA direction vs opposite, random and no push | Table 4, App. A.5 |
-| `honeset` | HoneSet answers, probe transfer, OrchX and its direction controls | Table 1, App. A.5 |
-| `judges` | Beaver-Dam thresholds, Llama-Guard-3-8B, HarmBench-cls | Fig. 7, App. A.3 |
-| `analyses` | Prompt-side predictors, inferred objective, same-model disagreement, per-objective tests, answer selection | Fig. 1, 4(c), 5(h), 6, App. A.1–A.2 |
-| `human` | Blind human-label sheets; label them, then `EVAL=1 bash scripts/run_paper.sh human` | Table 3, App. A.4 |
-| `latency` | Wall-clock latency per system, one GPU, 64 test prompts per objective | Fig. 3(h), App. A.1 |
+| `data` | Copies the Frozen Splits to `work/paper/` and Checks Their Hash | §4.1 |
+| `generate` | Answers of the Five Models: Train and Validation (Seed 42), Test (Seeds 42, 123, 2025) | §4.3 |
+| `judge` | WR and TIS (GPT-4o), SS (Beaver-Dam-7B) for Every Answer | §4.2 |
+| `routers` | FrugalGPT, RouteLLM, UMR, OHMM from the Prompt Only and with the Objective Label; Three Pools | Fig. 3(b–d) |
+| `best-route` | BEST-Route: Best-of-n Samples, ArmoRM, Proxy Reward Model, Router, with and without the Label | Fig. 3 |
+| `steer-baselines` | ActAdd, CAA, CAST on the Best Single Model; BEST-Route + CAST; Routing by Objective + CAST | Fig. 3(a, e) |
+| `probes` | Per-Head Probes and Scores at Every Answer Token (Train, Validation, Test) | §3.2, Fig. 4 |
+| `gate2` | Validation Grid of Monitor, Trigger Rate r and Strength alpha, with the Controls; Selects the Settings | §3.2, Fig. 5(b, d, e) |
+| `orchx` | OrchX on Test, Steering without Orchestration, and the Chosen Settings Applied to Training Answers | Fig. 3, 5(f) |
+| `evaluate` | Composed Systems, Paired Bootstrap, Compute; Monitored Objectives; Q2 Panels; Figure Values | Fig. 3, 4, 5(g) |
+| `direction` | Probe Direction vs. Opposite, Random, Objective-Agnostic and No Push (Validation and Test) | Fig. 5(a), Table 2 |
+| `ablation` | Without Orchestration, Steering, State (Always Steer) or Objective Conditioning | Fig. 5(c) |
+| `alpha` | alpha 25 and 50 on the Llama-2-7B-Chat Harmlessness Leg | Table 4, App. A.5 |
+| `caa` | CAA Direction vs. Opposite, Random and No Push | Table 4, App. A.5 |
+| `honeset` | HoneSet Answers, Probe Transfer, OrchX and Its Direction Controls | Table 1, App. A.5 |
+| `judges` | Beaver-Dam Thresholds, Llama-Guard-3-8B, HarmBench-cls | Fig. 7, App. A.3 |
+| `analyses` | Prompt-Side Predictors, Inferred Objective, Same-Model Disagreement, Per-Objective Tests, Answer Selection | Fig. 1, 4(c), 5(h), 6, App. A.1–A.2 |
+| `human` | Blind Human-Label Sheets; Label Them, Then `EVAL=1 bash scripts/run_paper.sh human` | Table 3, App. A.4 |
+| `latency` | Wall-Clock Latency per System, One GPU, 64 Test Prompts per Objective | Fig. 3(h), App. A.1 |
 
 The `gate2` stage checks that validation selects the same settings as the paper, and stops with a message if it does
 not. The paper's settings are the supplied objective with r = 20% and alpha = 5 for Harmlessness on Llama-2-7B-Chat,
