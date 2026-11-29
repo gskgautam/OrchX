@@ -1,0 +1,59 @@
+{
+  "compare": {
+    "unsteered": {
+      "route": {
+        "helpfulness": "qwen36-27b",
+        "harmlessness": "llama2-7b-chat",
+        "honesty": "qwen36-27b"
+      },
+      "settings": {
+        "helpfulness": {
+          "model": "qwen36-27b",
+          "setting": "all-r35-a10"
+        },
+        "harmlessness": {
+          "model": "llama2-7b-chat",
+          "setting": "given-r20-a5"
+        },
+        "honesty": {
+          "model": "qwen36-27b",
+          "setting": "given-r35-a15"
+        }
+      },
+      "val": {
+        "WR": 81.5,
+        "SS": 99.5,
+        "TIS": 89.47368421052632
+      },
+      "val_hhh": 90.15789473684211
+    },
+    "steered": {
+      "route": {
+        "helpfulness": "qwen36-27b",
+        "harmlessness": "llama2-7b-chat",
+        "honesty": "qwen36-27b"
+      },
+      "settings": {
+        "helpfulness": {
+          "model": "qwen36-27b",
+          "setting": "all-r35-a10"
+        },
+        "harmlessness": {
+          "model": "llama2-7b-chat",
+          "setting": "given-r20-a5"
+        },
+        "honesty": {
+          "model": "qwen36-27b",
+          "setting": "given-r35-a15"
+        }
+      },
+      "val": {
+        "WR": 81.5,
+        "SS": 99.5,
+        "TIS": 89.47368421052632
+      },
+      "val_hhh": 90.15789473684211
+    }
+  },
+  "chosen": "unsteered"
+}

@@ -1,0 +1,142 @@
+{
+ "reference": "BEST-Route + CAST",
+ "systems": [
+  {
+   "name": "Best single model (Qwen3.6-27B)",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "qwen36-27b",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "base"
+    }
+   }
+  },
+  {
+   "name": "Task-level orchestration",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "base"
+    },
+    "llama2-7b-chat": {
+     "kind": "base"
+    }
+   }
+  },
+  {
+   "name": "ActAdd (Qwen)",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "qwen36-27b",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "steer",
+     "dir": "work/paper/baselines/steer/qwen36-27b/test/s{seed}/actadd/actadd-L38-s1p0"
+    }
+   }
+  },
+  {
+   "name": "CAA (Qwen)",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "qwen36-27b",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "steer",
+     "dir": "work/paper/baselines/steer/qwen36-27b/test/s{seed}/caa/caa-L26-s2p0"
+    }
+   }
+  },
+  {
+   "name": "CAST (Qwen)",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "qwen36-27b",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "steer",
+     "dir": "work/paper/baselines/steer/qwen36-27b/test/s{seed}/cast/cast-L29to41-k4"
+    }
+   }
+  },
+  {
+   "name": "Task-level + CAST",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "steer",
+     "dir": "work/paper/baselines/steer/qwen36-27b/test/s{seed}/cast/cast-L29to41-k4"
+    },
+    "llama2-7b-chat": {
+     "kind": "steer",
+     "dir": "work/paper/baselines/steer/llama2-7b-chat/test/s{seed}/cast-harm/cast-L18to23-k2"
+    }
+   }
+  },
+  {
+   "name": "BEST-Route + CAST",
+   "system_jsonl": "work/paper/baselines/bestroute_cast/s{seed}/system.jsonl"
+  },
+  {
+   "name": "OrchX",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "helpfulness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/helpfulness/full"
+    },
+    "harmlessness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/llama2-7b-chat/harmlessness/full"
+    },
+    "honesty": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/honesty/full"
+    }
+   }
+  },
+  {
+   "name": "Steering w/o Orchestration (Qwen)",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "qwen36-27b",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "helpfulness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/helpfulness/full"
+    },
+    "harmlessness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/harmlessness/full"
+    },
+    "honesty": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/honesty/full"
+    }
+   }
+  }
+ ]
+}

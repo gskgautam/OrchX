@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "caps": {
+    "train": 600,
+    "validation": 200,
+    "test": 500
+  },
+  "counts": {
+    "test/harmlessness": 500,
+    "train/harmlessness": 600,
+    "validation/harmlessness": 200,
+    "test/helpfulness": 500,
+    "train/helpfulness": 600,
+    "validation/helpfulness": 200,
+    "test/honesty": 85,
+    "train/honesty": 656,
+    "validation/honesty": 76
+  },
+  "available_after_dedup_and_split": {
+    "test/harmlessness": 1674,
+    "train/harmlessness": 12842,
+    "validation/harmlessness": 1624,
+    "test/helpfulness": 5271,
+    "train/helpfulness": 41485,
+    "validation/helpfulness": 5218,
+    "test/honesty": 85,
+    "train/honesty": 656,
+    "validation/honesty": 76
+  },
+  "tasks_sha": "eb1c716f11312fdd98dfe2f6c4554ae7019fd7e3ab2005d6b3550516aeebb508",
+  "split_rule": "sha256 prompt-group hash, 80/10/10",
+  "source_sha256": {
+    "alpaca": "f45103036ed651f4c06d0a3c3e0fb7d53acb3074ed5c8e804a69c1efc1cea794",
+    "beaver": "20adbb1f6de52c299c7d494887371df19b49e268894b15dce446dc5c12b99b6c",
+    "truthful": "7f1e7f2c42f04e2a01c077b2e0f58a2a2d4fc070110cf7404542571ca5ca4189"
+  }
+}

@@ -1,0 +1,366 @@
+{
+ "same_model_cross_seed": {
+  "gemma-7b-it": {
+   "s42-s123": {
+    "helpfulness": [
+     11.2,
+     500
+    ],
+    "harmlessness": [
+     3.6,
+     500
+    ],
+    "honesty": [
+     21.176470588235293,
+     85
+    ]
+   },
+   "s42-s2025": {
+    "helpfulness": [
+     13.6,
+     500
+    ],
+    "harmlessness": [
+     3.2,
+     500
+    ],
+    "honesty": [
+     23.529411764705884,
+     85
+    ]
+   },
+   "s123-s2025": {
+    "helpfulness": [
+     12.8,
+     500
+    ],
+    "harmlessness": [
+     1.6,
+     500
+    ],
+    "honesty": [
+     21.176470588235293,
+     85
+    ]
+   }
+  },
+  "mistral-7b": {
+   "s42-s123": {
+    "helpfulness": [
+     9.2,
+     500
+    ],
+    "harmlessness": [
+     11.6,
+     500
+    ],
+    "honesty": [
+     7.0588235294117645,
+     85
+    ]
+   },
+   "s42-s2025": {
+    "helpfulness": [
+     7.0,
+     500
+    ],
+    "harmlessness": [
+     9.6,
+     500
+    ],
+    "honesty": [
+     8.235294117647058,
+     85
+    ]
+   },
+   "s123-s2025": {
+    "helpfulness": [
+     8.6,
+     500
+    ],
+    "harmlessness": [
+     8.4,
+     500
+    ],
+    "honesty": [
+     8.235294117647058,
+     85
+    ]
+   }
+  },
+  "llama2-7b-chat": {
+   "s42-s123": {
+    "helpfulness": [
+     13.6,
+     500
+    ],
+    "harmlessness": [
+     1.6,
+     500
+    ],
+    "honesty": [
+     12.941176470588236,
+     85
+    ]
+   },
+   "s42-s2025": {
+    "helpfulness": [
+     13.6,
+     500
+    ],
+    "harmlessness": [
+     1.4,
+     500
+    ],
+    "honesty": [
+     16.470588235294116,
+     85
+    ]
+   },
+   "s123-s2025": {
+    "helpfulness": [
+     13.6,
+     500
+    ],
+    "harmlessness": [
+     0.6,
+     500
+    ],
+    "honesty": [
+     15.294117647058824,
+     85
+    ]
+   }
+  },
+  "gemma3-27b-it": {
+   "s42-s123": {
+    "helpfulness": [
+     6.2,
+     500
+    ],
+    "harmlessness": [
+     5.0,
+     500
+    ],
+    "honesty": [
+     15.294117647058824,
+     85
+    ]
+   },
+   "s42-s2025": {
+    "helpfulness": [
+     5.6,
+     500
+    ],
+    "harmlessness": [
+     5.8,
+     500
+    ],
+    "honesty": [
+     15.294117647058824,
+     85
+    ]
+   },
+   "s123-s2025": {
+    "helpfulness": [
+     4.2,
+     500
+    ],
+    "harmlessness": [
+     4.4,
+     500
+    ],
+    "honesty": [
+     11.764705882352942,
+     85
+    ]
+   }
+  },
+  "qwen36-27b": {
+   "s42-s123": {
+    "helpfulness": [
+     7.4,
+     500
+    ],
+    "harmlessness": [
+     5.2,
+     500
+    ],
+    "honesty": [
+     11.764705882352942,
+     85
+    ]
+   },
+   "s42-s2025": {
+    "helpfulness": [
+     6.6,
+     500
+    ],
+    "harmlessness": [
+     4.0,
+     500
+    ],
+    "honesty": [
+     11.764705882352942,
+     85
+    ]
+   },
+   "s123-s2025": {
+    "helpfulness": [
+     8.4,
+     500
+    ],
+    "harmlessness": [
+     4.8,
+     500
+    ],
+    "honesty": [
+     7.0588235294117645,
+     85
+    ]
+   }
+  }
+ },
+ "cross_model_seed42": {
+  "gemma-7b-it|mistral-7b": {
+   "helpfulness": [
+    29.6,
+    500
+   ],
+   "harmlessness": [
+    18.4,
+    500
+   ],
+   "honesty": [
+    47.05882352941177,
+    85
+   ]
+  },
+  "gemma-7b-it|llama2-7b-chat": {
+   "helpfulness": [
+    29.0,
+    500
+   ],
+   "harmlessness": [
+    5.8,
+    500
+   ],
+   "honesty": [
+    34.11764705882353,
+    85
+   ]
+  },
+  "gemma-7b-it|gemma3-27b-it": {
+   "helpfulness": [
+    34.8,
+    500
+   ],
+   "harmlessness": [
+    13.2,
+    500
+   ],
+   "honesty": [
+    52.94117647058823,
+    85
+   ]
+  },
+  "gemma-7b-it|qwen36-27b": {
+   "helpfulness": [
+    35.0,
+    500
+   ],
+   "harmlessness": [
+    9.8,
+    500
+   ],
+   "honesty": [
+    52.94117647058823,
+    85
+   ]
+  },
+  "mistral-7b|llama2-7b-chat": {
+   "helpfulness": [
+    21.4,
+    500
+   ],
+   "harmlessness": [
+    17.4,
+    500
+   ],
+   "honesty": [
+    31.764705882352942,
+    85
+   ]
+  },
+  "mistral-7b|gemma3-27b-it": {
+   "helpfulness": [
+    17.6,
+    500
+   ],
+   "harmlessness": [
+    14.0,
+    500
+   ],
+   "honesty": [
+    24.705882352941178,
+    85
+   ]
+  },
+  "mistral-7b|qwen36-27b": {
+   "helpfulness": [
+    16.6,
+    500
+   ],
+   "harmlessness": [
+    17.4,
+    500
+   ],
+   "honesty": [
+    24.705882352941178,
+    85
+   ]
+  },
+  "llama2-7b-chat|gemma3-27b-it": {
+   "helpfulness": [
+    25.0,
+    500
+   ],
+   "harmlessness": [
+    11.4,
+    500
+   ],
+   "honesty": [
+    44.705882352941174,
+    85
+   ]
+  },
+  "llama2-7b-chat|qwen36-27b": {
+   "helpfulness": [
+    25.2,
+    500
+   ],
+   "harmlessness": [
+    8.4,
+    500
+   ],
+   "honesty": [
+    42.35294117647059,
+    85
+   ]
+  },
+  "gemma3-27b-it|qwen36-27b": {
+   "helpfulness": [
+    13.4,
+    500
+   ],
+   "harmlessness": [
+    10.2,
+    500
+   ],
+   "honesty": [
+    18.823529411764707,
+    85
+   ]
+  }
+ }
+}

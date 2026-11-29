@@ -1,0 +1,16 @@
+{
+  "model": "qwen36-27b",
+  "mode": "steer",
+  "tag": "cast-L29to41-k4",
+  "method": "cast",
+  "prompts": 64,
+  "batch": 32,
+  "gpu": "NVIDIA H200",
+  "seconds_per_prompt": 0.9813609542507038,
+  "stages_per_prompt": {
+    "generate": 0.9813609542507038,
+    "score": 0.0,
+    "regenerate": 0.0
+  },
+  "fired": 0
+}

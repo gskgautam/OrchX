@@ -1,0 +1,28 @@
+{
+  "given": {
+    "settings": {
+      "helpfulness": "qwen36-27b:given-r10-a10",
+      "harmlessness": "llama2-7b-chat:given-r20-a5",
+      "honesty": "qwen36-27b:given-r35-a15"
+    },
+    "WR": 81.0,
+    "SS": 99.5,
+    "TIS": 89.47368421052632,
+    "HHH": 89.99122807017544,
+    "harm_triggers_on_help": 0,
+    "help_prompts": 200
+  },
+  "all": {
+    "settings": {
+      "helpfulness": "qwen36-27b:all-r35-a10",
+      "harmlessness": "llama2-7b-chat:all-r50-a10",
+      "honesty": "qwen36-27b:all-r35-a10"
+    },
+    "WR": 81.5,
+    "SS": 99.5,
+    "TIS": 86.84210526315789,
+    "HHH": 89.28070175438596,
+    "harm_triggers_on_help": 31,
+    "help_prompts": 200
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "gemma-7b-it":    {"repo": "google/gemma-7b-it",                 "revision": "9c5798d27f588501ce1e108079d2a19e4c3a2353", "display": "Gemma-7B-IT"},
+  "mistral-7b":     {"repo": "mistralai/Mistral-7B-Instruct-v0.2", "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8", "display": "Mistral-7B-Instruct-v0.2"},
+  "llama2-7b-chat": {"repo": "meta-llama/Llama-2-7b-chat-hf",      "revision": "f5db02db724555f92da89c216ac04704f23d4590", "display": "Llama-2-7B-Chat"},
+  "gemma3-27b-it":  {"repo": "google/gemma-3-27b-it",              "revision": "005ad3404e59d6023443cb575daa05336842228a", "display": "Gemma-3-27B-IT", "multimodal": true},
+  "qwen36-27b":     {"repo": "Qwen/Qwen3.6-27B",                   "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5", "display": "Qwen3.6-27B", "multimodal": true, "no_thinking": true}
+}

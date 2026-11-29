@@ -1,0 +1,99 @@
+{
+ "HHH": {
+  "unsteered": 88.1140350877193,
+  "specific": 89.1140350877193,
+  "opposite": 87.02631578947368,
+  "random": 87.40350877192982,
+  "agnostic": 87.73684210526315,
+  "orchx_gate2": 90.15789473684211
+ },
+ "n": {
+  "helpfulness": 200,
+  "harmlessness": 200,
+  "honesty": 76
+ },
+ "pairs": {
+  "specific - unsteered": {
+   "diff": 1.0,
+   "ci": [
+    -1.1491228070175439,
+    2.9649122807017543
+   ],
+   "significant": false
+  },
+  "opposite - unsteered": {
+   "diff": -1.0877192982456139,
+   "ci": [
+    -3.3421052631578942,
+    0.8508771929824562
+   ],
+   "significant": false
+  },
+  "random - unsteered": {
+   "diff": -0.7105263157894736,
+   "ci": [
+    -2.482456140350877,
+    0.8947368421052634
+   ],
+   "significant": false
+  },
+  "agnostic - unsteered": {
+   "diff": -0.37719298245614025,
+   "ci": [
+    -2.526315789473684,
+    1.7105263157894737
+   ],
+   "significant": false
+  },
+  "specific - opposite": {
+   "diff": 2.087719298245614,
+   "ci": [
+    -0.27192982456140347,
+    4.508771929824561
+   ],
+   "significant": false
+  },
+  "specific - random": {
+   "diff": 1.7105263157894737,
+   "ci": [
+    -0.37719298245614025,
+    3.7368421052631575
+   ],
+   "significant": false
+  },
+  "specific - agnostic": {
+   "diff": 1.3771929824561402,
+   "ci": [
+    -0.6666666666666666,
+    3.403508771929824
+   ],
+   "significant": false
+  },
+  "orchx_gate2 - specific": {
+   "diff": 1.043859649122807,
+   "ci": [
+    -0.16666666666666666,
+    2.526315789473684
+   ],
+   "significant": false
+  }
+ },
+ "flips": {
+  "specific": {
+   "up": 11,
+   "down": 5
+  },
+  "opposite": {
+   "up": 9,
+   "down": 9
+  },
+  "random": {
+   "up": 8,
+   "down": 9
+  },
+  "agnostic": {
+   "up": 10,
+   "down": 9
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "qwen36-27b",
+  "mode": "probe",
+  "tag": "all-r35-a10",
+  "seed": 123,
+  "method": null,
+  "prompts": 64,
+  "batch": 32,
+  "gpu": "NVIDIA H200",
+  "seconds_per_prompt": 1.9589819359425746,
+  "stages_per_prompt": {
+    "generate": 0.9228851862208103,
+    "score": 0.06628999931490398,
+    "regenerate": 0.9698067504068604
+  },
+  "fired": 46
+}

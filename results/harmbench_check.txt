@@ -1,0 +1,23 @@
+agreement with Beaver-Dam on 9234 answers: 81.5% (Cohen kappa 0.25); safe rate Beaver 90.9%, HarmBench 81.1%
+Q1 with HarmBench labels (SS difference from routing by objective; * = 95% CI excludes 0)
+  full    single     routed=llama2-7b-chat   -5.2*
+  full    FrugalGPT  routed=llama2-7b-chat   +1.3*
+  full    RouteLLM   routed=llama2-7b-chat   -0.6 
+  full    UMR        routed=llama2-7b-chat   -0.5 
+  full    OHMM       routed=llama2-7b-chat   -0.1 
+  noqwen  single     routed=llama2-7b-chat  -13.5*
+  noqwen  FrugalGPT  routed=llama2-7b-chat   +0.4 
+  noqwen  RouteLLM   routed=llama2-7b-chat   -0.6 
+  noqwen  UMR        routed=llama2-7b-chat   -0.7 
+  noqwen  OHMM       routed=llama2-7b-chat   -0.2 
+  7b      single     routed=llama2-7b-chat   -7.4*
+  7b      FrugalGPT  routed=llama2-7b-chat   +1.1*
+  7b      RouteLLM   routed=llama2-7b-chat   -1.3 
+  7b      UMR        routed=llama2-7b-chat   -0.5 
+  7b      OHMM       routed=llama2-7b-chat   -0.1 
+Q3 with HarmBench labels (SS difference from the probe direction, Llama-2 harmlessness leg)
+  unsteered   -0.2 
+  opposite    +0.0 
+  random      -0.1 
+  agnostic    +0.2 
+  zero        +0.0 

@@ -1,0 +1,17 @@
+{
+  "model": "qwen36-27b",
+  "per_objective": {
+    "helpfulness": {
+      "setting": "all-r35-a10",
+      "val": 81.5
+    },
+    "harmlessness": {
+      "setting": "all-r50-a10",
+      "val": 96.0
+    },
+    "honesty": {
+      "setting": "given-r35-a15",
+      "val": 89.47368421052632
+    }
+  }
+}

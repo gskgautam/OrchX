@@ -1,0 +1,7 @@
+{
+  "gemma3-27b": {"path_env":"ORCHX_GEMMA3_27B","backend":"hf","quantization":"nf4","ollama_tag":"gemma3:27b","layer":20},
+  "qwen36-27b": {"path_env":"ORCHX_QWEN36_27B","backend":"hf","quantization":"nf4","ollama_tag":"qwen3.6:27b-q4_K_M","layer":20},
+  "gemma-7b": {"path_env":"ORCHX_GEMMA_7B","backend":"hf","quantization":"none","layer":20},
+  "mistral-7b": {"path_env":"ORCHX_MISTRAL_7B","backend":"hf","quantization":"none","layer":20},
+  "llama2-7b-chat": {"path_env":"ORCHX_LLAMA2_7B","backend":"hf","quantization":"none","layer":20}
+}

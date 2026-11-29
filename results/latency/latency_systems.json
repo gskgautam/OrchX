@@ -1,0 +1,9 @@
+{
+ "Best single model (Qwen)": 0.9370565874631186,
+ "Task-level orchestration": 0.6739839927544934,
+ "CAST (Qwen)": 0.973976028058128,
+ "Task-level + CAST": 0.6849444875845574,
+ "OrchX": 1.3704706350540303,
+ "Steering w/o Orchestration (Qwen)": 1.992564878119544,
+ "BEST-Route + CAST": 0.9654029804854948
+}

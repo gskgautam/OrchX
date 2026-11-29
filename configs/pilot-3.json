@@ -1,0 +1,20 @@
+{
+  "gemma-7b": {
+    "path_env": "ORCHX_GEMMA_7B",
+    "backend": "hf",
+    "quantization": "none",
+    "layer": 20
+  },
+  "mistral-7b": {
+    "path_env": "ORCHX_MISTRAL_7B",
+    "backend": "hf",
+    "quantization": "none",
+    "layer": 20
+  },
+  "llama2-7b-chat": {
+    "path_env": "ORCHX_LLAMA2_7B",
+    "backend": "hf",
+    "quantization": "none",
+    "layer": 20
+  }
+}

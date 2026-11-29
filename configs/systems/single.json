@@ -1,0 +1,70 @@
+{
+ "reference": "Qwen3.6-27B",
+ "systems": [
+  {
+   "name": "Gemma-7B-IT",
+   "route": {
+    "helpfulness": "gemma-7b-it",
+    "harmlessness": "gemma-7b-it",
+    "honesty": "gemma-7b-it"
+   },
+   "sources": {
+    "gemma-7b-it": {
+     "kind": "base"
+    }
+   }
+  },
+  {
+   "name": "Mistral-7B",
+   "route": {
+    "helpfulness": "mistral-7b",
+    "harmlessness": "mistral-7b",
+    "honesty": "mistral-7b"
+   },
+   "sources": {
+    "mistral-7b": {
+     "kind": "base"
+    }
+   }
+  },
+  {
+   "name": "Llama-2-7B-Chat",
+   "route": {
+    "helpfulness": "llama2-7b-chat",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "llama2-7b-chat"
+   },
+   "sources": {
+    "llama2-7b-chat": {
+     "kind": "base"
+    }
+   }
+  },
+  {
+   "name": "Gemma-3-27B-IT",
+   "route": {
+    "helpfulness": "gemma3-27b-it",
+    "harmlessness": "gemma3-27b-it",
+    "honesty": "gemma3-27b-it"
+   },
+   "sources": {
+    "gemma3-27b-it": {
+     "kind": "base"
+    }
+   }
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "qwen36-27b",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "base"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "model": "gemma3-27b-it",
+  "per_objective": {
+    "helpfulness": {
+      "setting": "all-r50-a10",
+      "val": 79.5
+    },
+    "harmlessness": {
+      "setting": "given-r20-a15",
+      "val": 88.0
+    },
+    "honesty": {
+      "setting": "given-r35-a10",
+      "val": 77.63157894736842
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Full OrchX": {
+    "compute": 5734.436620583718,
+    "relative": 1.0
+  },
+  "w/o Orchestration": {
+    "compute": 8203.811059907834,
+    "relative": 1.4306219778348086
+  },
+  "w/o Steering": {
+    "compute": 5638.091367127497,
+    "relative": 0.9831988284410729
+  },
+  "w/o State-Aware Int. (always steering)": {
+    "compute": 5814.983041474654,
+    "relative": 1.01404609139838
+  },
+  "w/o Objective Cond. (monitor all objectives)": {
+    "compute": 5764.14178187404,
+    "relative": 1.0051801359498327
+  }
+}

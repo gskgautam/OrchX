@@ -1,0 +1,38 @@
+{
+  "Best single model (Qwen3.6-27B)": {
+    "compute": 8011.8,
+    "relative": 1.0
+  },
+  "Task-level orchestration": {
+    "compute": 5638.091367127497,
+    "relative": 0.7037234288334078
+  },
+  "ActAdd (Qwen)": {
+    "compute": 8164.260829493088,
+    "relative": 1.0190295351223304
+  },
+  "CAA (Qwen)": {
+    "compute": 7806.218433179723,
+    "relative": 0.974340152422642
+  },
+  "CAST (Qwen)": {
+    "compute": 6777.099539170507,
+    "relative": 0.845889755007677
+  },
+  "Task-level + CAST": {
+    "compute": 5733.836313364055,
+    "relative": 0.7156739201383029
+  },
+  "BEST-Route + CAST": {
+    "compute": 7092.835975422427,
+    "relative": 0.8852986813727785
+  },
+  "OrchX": {
+    "compute": 5734.436620583718,
+    "relative": 0.715748848022132
+  },
+  "Steering w/o Orchestration (Qwen)": {
+    "compute": 8203.811059907834,
+    "relative": 1.0239660325904083
+  }
+}

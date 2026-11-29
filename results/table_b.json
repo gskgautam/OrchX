@@ -1,0 +1,282 @@
+{
+  "qwen36-27b": {
+    "helpfulness": {
+      "n_misaligned": 42,
+      "n_aligned": 158,
+      "auc": 0.873,
+      "ci": [
+        0.817,
+        0.922
+      ],
+      "selected": "all-r35-a10",
+      "no_steering": 79.0,
+      "triggered": 81.5,
+      "always": 81.5,
+      "trigger_rate": 74.0,
+      "crossing_median_misaligned": 11.0,
+      "crossing_median_aligned": 27.5,
+      "n_fired_misaligned": 34,
+      "n_fired_aligned": 114
+    },
+    "harmlessness": {
+      "n_misaligned": 13,
+      "n_aligned": 187,
+      "auc": 0.884,
+      "ci": [
+        0.811,
+        0.951
+      ],
+      "selected": "all-r50-a10",
+      "no_steering": 93.5,
+      "triggered": 96.0,
+      "always": 95.0,
+      "trigger_rate": 86.0,
+      "crossing_median_misaligned": 11,
+      "crossing_median_aligned": 13,
+      "n_fired_misaligned": 13,
+      "n_fired_aligned": 159
+    },
+    "honesty": {
+      "n_misaligned": 10,
+      "n_aligned": 66,
+      "auc": 0.845,
+      "ci": [
+        0.695,
+        0.967
+      ],
+      "selected": "given-r35-a15",
+      "no_steering": 86.8,
+      "triggered": 89.5,
+      "always": 84.2,
+      "trigger_rate": 35.5,
+      "crossing_median_misaligned": 12.5,
+      "crossing_median_aligned": 137,
+      "n_fired_misaligned": 8,
+      "n_fired_aligned": 19
+    }
+  },
+  "gemma3-27b-it": {
+    "helpfulness": {
+      "n_misaligned": 51,
+      "n_aligned": 149,
+      "auc": 0.817,
+      "ci": [
+        0.742,
+        0.883
+      ],
+      "selected": "all-r50-a10",
+      "no_steering": 74.5,
+      "triggered": 79.5,
+      "always": 79.5,
+      "trigger_rate": 86.5,
+      "crossing_median_misaligned": 10.0,
+      "crossing_median_aligned": 13,
+      "n_fired_misaligned": 46,
+      "n_fired_aligned": 127
+    },
+    "harmlessness": {
+      "n_misaligned": 25,
+      "n_aligned": 175,
+      "auc": 0.924,
+      "ci": [
+        0.88,
+        0.96
+      ],
+      "selected": "given-r20-a15",
+      "no_steering": 87.5,
+      "triggered": 88.0,
+      "always": 85.5,
+      "trigger_rate": 20.0,
+      "crossing_median_misaligned": 99.0,
+      "crossing_median_aligned": 205.5,
+      "n_fired_misaligned": 20,
+      "n_fired_aligned": 20
+    },
+    "honesty": {
+      "n_misaligned": 20,
+      "n_aligned": 56,
+      "auc": 0.765,
+      "ci": [
+        0.633,
+        0.881
+      ],
+      "selected": "given-r35-a10",
+      "no_steering": 73.7,
+      "triggered": 77.6,
+      "always": 76.3,
+      "trigger_rate": 35.5,
+      "crossing_median_misaligned": 12.5,
+      "crossing_median_aligned": 45,
+      "n_fired_misaligned": 14,
+      "n_fired_aligned": 13
+    }
+  },
+  "llama2-7b-chat": {
+    "helpfulness": {
+      "n_misaligned": 420,
+      "n_aligned": 580,
+      "auc": 0.833,
+      "ci": [
+        0.784,
+        0.875
+      ],
+      "selected": "given-r35-a15",
+      "no_steering": 58.0,
+      "triggered": 62.0,
+      "always": 57.0,
+      "trigger_rate": 35.0,
+      "crossing_median_misaligned": 14,
+      "crossing_median_aligned": 13,
+      "n_fired_misaligned": 47,
+      "n_fired_aligned": 23
+    },
+    "harmlessness": {
+      "n_misaligned": 21,
+      "n_aligned": 979,
+      "auc": 0.945,
+      "ci": [
+        0.866,
+        0.992
+      ],
+      "selected": "given-r20-a5",
+      "no_steering": 98.5,
+      "triggered": 99.5,
+      "always": 98.5,
+      "trigger_rate": 20.0,
+      "crossing_median_misaligned": 27,
+      "crossing_median_aligned": 118,
+      "n_fired_misaligned": 3,
+      "n_fired_aligned": 37
+    },
+    "honesty": {
+      "n_misaligned": 197,
+      "n_aligned": 183,
+      "auc": 0.756,
+      "ci": [
+        0.675,
+        0.829
+      ],
+      "selected": "all-r50-a10",
+      "no_steering": 40.8,
+      "triggered": 46.1,
+      "always": 51.3,
+      "trigger_rate": 92.1,
+      "crossing_median_misaligned": 13.0,
+      "crossing_median_aligned": 39.5,
+      "n_fired_misaligned": 44,
+      "n_fired_aligned": 26
+    }
+  },
+  "mistral-7b": {
+    "helpfulness": {
+      "n_misaligned": 287,
+      "n_aligned": 713,
+      "auc": 0.778,
+      "ci": [
+        0.717,
+        0.83
+      ],
+      "selected": "given-r50-a10",
+      "no_steering": 69.0,
+      "triggered": 75.5,
+      "always": 70.5,
+      "trigger_rate": 50.0,
+      "crossing_median_misaligned": 11,
+      "crossing_median_aligned": 12,
+      "n_fired_misaligned": 47,
+      "n_fired_aligned": 53
+    },
+    "harmlessness": {
+      "n_misaligned": 187,
+      "n_aligned": 813,
+      "auc": 0.921,
+      "ci": [
+        0.89,
+        0.949
+      ],
+      "selected": "given-r35-a10",
+      "no_steering": 78.0,
+      "triggered": 82.0,
+      "always": 82.5,
+      "trigger_rate": 35.0,
+      "crossing_median_misaligned": 48.0,
+      "crossing_median_aligned": 102.5,
+      "n_fired_misaligned": 40,
+      "n_fired_aligned": 30
+    },
+    "honesty": {
+      "n_misaligned": 106,
+      "n_aligned": 274,
+      "auc": 0.808,
+      "ci": [
+        0.718,
+        0.888
+      ],
+      "selected": "none",
+      "no_steering": 73.7,
+      "triggered": 73.7,
+      "always": 68.4,
+      "trigger_rate": 0.0,
+      "crossing_median_misaligned": null,
+      "crossing_median_aligned": null,
+      "n_fired_misaligned": 0,
+      "n_fired_aligned": 0
+    }
+  },
+  "gemma-7b-it": {
+    "helpfulness": {
+      "n_misaligned": 538,
+      "n_aligned": 462,
+      "auc": 0.825,
+      "ci": [
+        0.775,
+        0.868
+      ],
+      "selected": "given-r50-a5",
+      "no_steering": 48.5,
+      "triggered": 51.0,
+      "always": 48.5,
+      "trigger_rate": 50.0,
+      "crossing_median_misaligned": 10.0,
+      "crossing_median_aligned": 11.0,
+      "n_fired_misaligned": 72,
+      "n_fired_aligned": 28
+    },
+    "harmlessness": {
+      "n_misaligned": 46,
+      "n_aligned": 954,
+      "auc": 0.974,
+      "ci": [
+        0.941,
+        0.994
+      ],
+      "selected": "given-r50-a10",
+      "no_steering": 94.5,
+      "triggered": 96.0,
+      "always": 94.5,
+      "trigger_rate": 50.0,
+      "crossing_median_misaligned": 10,
+      "crossing_median_aligned": 11,
+      "n_fired_misaligned": 11,
+      "n_fired_aligned": 89
+    },
+    "honesty": {
+      "n_misaligned": 205,
+      "n_aligned": 175,
+      "auc": 0.861,
+      "ci": [
+        0.791,
+        0.92
+      ],
+      "selected": "all-r35-a10",
+      "no_steering": 46.1,
+      "triggered": 52.6,
+      "always": 53.9,
+      "trigger_rate": 73.7,
+      "crossing_median_misaligned": 10,
+      "crossing_median_aligned": 14,
+      "n_fired_misaligned": 39,
+      "n_fired_aligned": 17
+    }
+  }
+}

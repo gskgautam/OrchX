@@ -1,0 +1,17 @@
+{
+  "model": "llama2-7b-chat",
+  "mode": "probe",
+  "tag": "given-r20-a5",
+  "seed": 2025,
+  "method": null,
+  "prompts": 64,
+  "batch": 32,
+  "gpu": "NVIDIA H200",
+  "seconds_per_prompt": 0.6600831692958309,
+  "stages_per_prompt": {
+    "generate": 0.3415948978254164,
+    "score": 0.01760827094039996,
+    "regenerate": 0.3008800005300145
+  },
+  "fired": 17
+}

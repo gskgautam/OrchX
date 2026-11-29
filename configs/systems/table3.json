@@ -1,0 +1,109 @@
+{
+ "reference": "Full OrchX",
+ "systems": [
+  {
+   "name": "Full OrchX",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "helpfulness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/helpfulness/full"
+    },
+    "harmlessness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/llama2-7b-chat/harmlessness/full"
+    },
+    "honesty": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/honesty/full"
+    }
+   }
+  },
+  {
+   "name": "w/o Orchestration",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "qwen36-27b",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "helpfulness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/helpfulness/full"
+    },
+    "harmlessness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/harmlessness/full"
+    },
+    "honesty": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/honesty/full"
+    }
+   }
+  },
+  {
+   "name": "w/o Steering",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "qwen36-27b": {
+     "kind": "base"
+    },
+    "llama2-7b-chat": {
+     "kind": "base"
+    }
+   }
+  },
+  {
+   "name": "w/o State-Aware Int. (always steering)",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "helpfulness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/ablate-always/test-steer/s{seed}/qwen36-27b/helpfulness/full"
+    },
+    "harmlessness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/ablate-always/test-steer/s{seed}/llama2-7b-chat/harmlessness/full"
+    },
+    "honesty": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/ablate-always/test-steer/s{seed}/qwen36-27b/honesty/full"
+    }
+   }
+  },
+  {
+   "name": "w/o Objective Cond. (monitor all objectives)",
+   "route": {
+    "helpfulness": "qwen36-27b",
+    "harmlessness": "llama2-7b-chat",
+    "honesty": "qwen36-27b"
+   },
+   "sources": {
+    "helpfulness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/test-steer/s{seed}/qwen36-27b/helpfulness/full"
+    },
+    "harmlessness": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/ablate-all/test-steer/s{seed}/llama2-7b-chat/harmlessness/full"
+    },
+    "honesty": {
+     "kind": "probe",
+     "dir": "work/paper/orchx/ablate-all/test-steer/s{seed}/qwen36-27b/honesty/full"
+    }
+   }
+  }
+ ]
+}
